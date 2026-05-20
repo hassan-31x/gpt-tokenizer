@@ -1,0 +1,784 @@
+=== MERGES ===
+Total merges: 256
+
+#     Pair                Token ID    Decoded bytes       
+----------------------------------------------------------
+1     (101, 32)           256         b'e '
+2     (44, 32)            257         b', '
+3     (100, 32)           258         b'd '
+4     (46, 32)            259         b'. '
+5     (114, 32)           260         b'r '
+6     (50, 48)            261         b'20'
+7     (115, 32)           262         b's '
+8     (105, 110)          263         b'in'
+9     (111, 110)          264         b'on'
+10    (114, 105)          265         b'ri'
+11    (116, 32)           266         b't '
+12    (116, 104)          267         b'th'
+13    (101, 258)          268         b'ed '
+14    (257, 261)          269         b', 20'
+15    (97, 110)           270         b'an'
+16    (97, 114)           271         b'ar'
+17    (101, 260)          272         b'er '
+18    (121, 32)           273         b'y '
+19    (97, 108)           274         b'al'
+20    (267, 256)          275         b'the '
+21    (118, 268)          276         b'ved '
+22    (119, 105)          277         b'wi'
+23    (101, 114)          278         b'er'
+24    (264, 32)           279         b'on '
+25    (277, 102)          280         b'wif'
+26    (82, 101)           281         b'Re'
+27    (83, 280)           282         b'Swif'
+28    (111, 260)          283         b'or '
+29    (99, 104)           284         b'ch'
+30    (269, 49)           285         b', 201'
+31    (111, 109)          286         b'om'
+32    (98, 272)           287         b'ber '
+33    (32, 275)           288         b' the '
+34    (97, 121)           289         b'ay'
+35    (101, 110)          290         b'en'
+36    (111, 114)          291         b'or'
+37    (274, 32)           292         b'al '
+38    (101, 109)          293         b'em'
+39    (46, 10)            294         b'.\n'
+40    (265, 101)          295         b'rie'
+41    (263, 103)          296         b'ing'
+42    (269, 50)           297         b', 202'
+43    (116, 105)          298         b'ti'
+44    (289, 108)          299         b'ayl'
+45    (34, 259)           300         b'". '
+46    (108, 108)          301         b'll'
+47    (84, 299)           302         b'Tayl'
+48    (116, 295)          303         b'trie'
+49    (294, 32)           304         b'.\n '
+50    (116, 111)          305         b'to'
+51    (259, 281)          306         b'. Re'
+52    (306, 303)          307         b'. Retrie'
+53    (307, 276)          308         b'. Retrieved '
+54    (302, 283)          309         b'Taylor '
+55    (101, 115)          310         b'es'
+56    (309, 282)          311         b'Taylor Swif'
+57    (117, 115)          312         b'us'
+58    (114, 286)          313         b'rom'
+59    (293, 287)          314         b'ember '
+60    (41, 259)           315         b'). '
+61    (65, 114)           316         b'Ar'
+62    (102, 313)          317         b'from'
+63    (315, 34)           318         b'). "'
+64    (270, 258)          319         b'and '
+65    (114, 101)          320         b're'
+66    (111, 117)          321         b'ou'
+67    (111, 265)          322         b'ori'
+68    (111, 102)          323         b'of'
+69    (103, 263)          324         b'gin'
+70    (296, 32)           325         b'ing '
+71    (284, 105)          326         b'chi'
+72    (93, 32)            327         b'] '
+73    (324, 292)          328         b'ginal '
+74    (317, 288)          329         b'from the '
+75    (322, 328)          330         b'original '
+76    (104, 256)          331         b'he '
+77    (316, 326)          332         b'Archi'
+78    (332, 276)          333         b'Archived '
+79    (329, 330)          334         b'from the original '
+80    (333, 334)          335         b'Archived from the original '
+81    (335, 279)          336         b'Archived from the original on '
+82    (259, 336)          337         b'. Archived from the original on '
+83    (97, 32)            338         b'a '
+84    (115, 116)          339         b'st'
+85    (105, 99)           340         b'ic'
+86    (46, 91)            341         b'.['
+87    (101, 99)           342         b'ec'
+88    (105, 301)          343         b'ill'
+89    (39, 262)           344         b"'s "
+90    (311, 266)          345         b'Taylor Swift '
+91    (111, 118)          346         b'ov'
+92    (97, 116)           347         b'at'
+93    (97, 262)           348         b'as '
+94    (101, 262)          349         b'es '
+95    (74, 117)           350         b'Ju'
+96    (323, 32)           351         b'of '
+97    (305, 32)           352         b'to '
+98    (117, 109)          353         b'um'
+99    (84, 331)           354         b'The '
+100   (271, 100)          355         b'ard'
+101   (263, 32)           356         b'in '
+102   (270, 32)           357         b'an '
+103   (101, 108)          358         b'el'
+104   (297, 51)           359         b', 2023'
+105   (271, 273)          360         b'ary '
+106   (267, 32)           361         b'th '
+107   (97, 109)           362         b'am'
+108   (108, 273)          363         b'ly '
+109   (111, 112)          364         b'op'
+110   (311, 116)          365         b'Taylor Swift'
+111   (116, 114)          366         b'tr'
+112   (105, 115)          367         b'is'
+113   (104, 272)          368         b'her '
+114   (111, 32)           369         b'o '
+115   (117, 360)          370         b'uary '
+116   (78, 346)           371         b'Nov'
+117   (312, 340)          372         b'usic'
+118   (371, 314)          373         b'November '
+119   (101, 119)          374         b'ew'
+120   (97, 266)           375         b'at '
+121   (108, 32)           376         b'l '
+122   (58, 32)            377         b': '
+123   (98, 111)           378         b'bo'
+124   (282, 266)          379         b'Swift '
+125   (68, 342)           380         b'Dec'
+126   (105, 116)          381         b'it'
+127   (105, 103)          382         b'ig'
+128   (66, 343)           383         b'Bill'
+129   (49, 48)            384         b'10'
+130   (97, 115)           385         b'as'
+131   (264, 103)          386         b'ong'
+132   (79, 99)            387         b'Oc'
+133   (97, 298)           388         b'ati'
+134   (83, 116)           389         b'St'
+135   (387, 305)          390         b'Octo'
+136   (390, 287)          391         b'October '
+137   (97, 99)            392         b'ac'
+138   (111, 119)          393         b'ow'
+139   (380, 314)          394         b'December '
+140   (383, 378)          395         b'Billbo'
+141   (97, 100)           396         b'ad'
+142   (108, 101)          397         b'le'
+143   (117, 114)          398         b'ur'
+144   (102, 283)          399         b'for '
+145   (32, 40)            400         b' ('
+146   (297, 50)           401         b', 2022'
+147   (117, 103)          402         b'ug'
+148   (284, 32)           403         b'ch '
+149   (115, 266)          404         b'st '
+150   (321, 110)          405         b'oun'
+151   (98, 353)           406         b'bum'
+152   (111, 108)          407         b'ol'
+153   (312, 266)          408         b'ust '
+154   (101, 98)           409         b'eb'
+155   (77, 97)            410         b'Ma'
+156   (350, 363)          411         b'July '
+157   (318, 345)          412         b'). "Taylor Swift '
+158   (107, 32)           413         b'k '
+159   (278, 115)          414         b'ers'
+160   (93, 91)            415         b']['
+161   (65, 402)           416         b'Aug'
+162   (416, 408)          417         b'August '
+163   (105, 100)          418         b'id'
+164   (297, 49)           419         b', 2021'
+165   (109, 101)          420         b'me'
+166   (101, 112)          421         b'ep'
+167   (261, 49)           422         b'201'
+168   (50, 51)            423         b'23'
+169   (285, 50)           424         b', 2012'
+170   (101, 271)          425         b'ear'
+171   (269, 261)          426         b', 2020'
+172   (73, 110)           427         b'In'
+173   (102, 105)          428         b'fi'
+174   (110, 256)          429         b'ne '
+175   (395, 355)          430         b'Billboard'
+176   (265, 116)          431         b'rit'
+177   (104, 105)          432         b'hi'
+178   (372, 32)           433         b'usic '
+179   (304, 34)           434         b'.\n "'
+180   (78, 374)           435         b'New'
+181   (100, 105)          436         b'di'
+182   (65, 112)           437         b'Ap'
+183   (285, 57)           438         b', 2019'
+184   (114, 111)          439         b'ro'
+185   (39, 32)            440         b"' "
+186   (115, 257)          441         b's, '
+187   (350, 429)          442         b'June '
+188   (323, 288)          443         b'of the '
+189   (99, 291)           444         b'cor'
+190   (50, 49)            445         b'21'
+191   (49, 57)            446         b'19'
+192   (105, 109)          447         b'im'
+193   (290, 32)           448         b'en '
+194   (409, 114)          449         b'ebr'
+195   (290, 116)          450         b'ent'
+196   (111, 301)          451         b'oll'
+197   (77, 271)           452         b'Mar'
+198   (265, 99)           453         b'ric'
+199   (277, 361)          454         b'with '
+200   (44, 91)            455         b',['
+201   (70, 449)           456         b'Febr'
+202   (456, 370)          457         b'February '
+203   (365, 344)          458         b"Taylor Swift's "
+204   (300, 430)          459         b'". Billboard'
+205   (101, 97)           460         b'ea'
+206   (285, 54)           461         b', 2016'
+207   (421, 116)          462         b'ept'
+208   (410, 273)          463         b'May '
+209   (285, 53)           464         b', 2015'
+210   (437, 265)          465         b'Apri'
+211   (465, 376)          466         b'April '
+212   (108, 256)          467         b'le '
+213   (65, 119)           468         b'Aw'
+214   (388, 264)          469         b'ation'
+215   (83, 462)           470         b'Sept'
+216   (470, 314)          471         b'September '
+217   (114, 97)           472         b'ra'
+218   (274, 406)          473         b'album'
+219   (67, 104)           474         b'Ch'
+220   (118, 256)          475         b've '
+221   (310, 266)          476         b'est '
+222   (74, 270)           477         b'Jan'
+223   (50, 50)            478         b'22'
+224   (477, 370)          479         b'January '
+225   (405, 366)          480         b'ountr'
+226   (382, 104)          481         b'igh'
+227   (300, 354)          482         b'". The '
+228   (359, 304)          483         b', 2023.\n '
+229   (49, 51)            484         b'13'
+230   (65, 108)           485         b'Al'
+231   (101, 116)          486         b'et'
+232   (310, 115)          487         b'ess'
+233   (452, 403)          488         b'March '
+234   (117, 116)          489         b'ut'
+235   (119, 431)          490         b'writ'
+236   (108, 111)          491         b'lo'
+237   (115, 386)          492         b'song'
+238   (226, 128)          493         b'\xe2\x80'
+239   (271, 258)          494         b'ard '
+240   (48, 32)            495         b'0 '
+241   (117, 108)          496         b'ul'
+242   (50, 52)            497         b'24'
+243   (105, 262)          498         b'is '
+244   (298, 99)           499         b'tic'
+245   (97, 103)           500         b'ag'
+246   (34, 32)            501         b'" '
+247   (65, 110)           502         b'An'
+248   (49, 56)            503         b'18'
+249   (102, 291)          504         b'for'
+250   (480, 273)          505         b'ountry '
+251   (65, 420)           506         b'Ame'
+252   (506, 453)          507         b'Americ'
+253   (32, 84)            508         b' T'
+254   (115, 296)          509         b'sing'
+255   (119, 348)          510         b'was '
+256   (49, 50)            511         b'12'
+
+=== VOCAB ===
+Total tokens: 512
+
+Token ID    Bytes (repr)                  Text                
+--------------------------------------------------------------
+0           b'\x00'                                           
+1           b'\x01'                                          
+2           b'\x02'                                          
+3           b'\x03'                                          
+4           b'\x04'                                          
+5           b'\x05'                                          
+6           b'\x06'                                          
+7           b'\x07'                                          
+8           b'\x08'                                          
+9           b'\t'                         	                   
+10          b'\n'                         
+                   
+11          b'\x0b'                                          
+12          b'\x0c'                                          
+13          b'\r'                                            
+14          b'\x0e'                                          
+15          b'\x0f'                                          
+16          b'\x10'                                          
+17          b'\x11'                                          
+18          b'\x12'                                          
+19          b'\x13'                                          
+20          b'\x14'                                          
+21          b'\x15'                                          
+22          b'\x16'                                          
+23          b'\x17'                                          
+24          b'\x18'                                          
+25          b'\x19'                                          
+26          b'\x1a'                                          
+27          b'\x1b'                                          
+28          b'\x1c'                                          
+29          b'\x1d'                                          
+30          b'\x1e'                                          
+31          b'\x1f'                                          
+32          b' '                                              
+33          b'!'                          !                   
+34          b'"'                          "                   
+35          b'#'                          #                   
+36          b'$'                          $                   
+37          b'%'                          %                   
+38          b'&'                          &                   
+39          b"'"                          '                   
+40          b'('                          (                   
+41          b')'                          )                   
+42          b'*'                          *                   
+43          b'+'                          +                   
+44          b','                          ,                   
+45          b'-'                          -                   
+46          b'.'                          .                   
+47          b'/'                          /                   
+48          b'0'                          0                   
+49          b'1'                          1                   
+50          b'2'                          2                   
+51          b'3'                          3                   
+52          b'4'                          4                   
+53          b'5'                          5                   
+54          b'6'                          6                   
+55          b'7'                          7                   
+56          b'8'                          8                   
+57          b'9'                          9                   
+58          b':'                          :                   
+59          b';'                          ;                   
+60          b'<'                          <                   
+61          b'='                          =                   
+62          b'>'                          >                   
+63          b'?'                          ?                   
+64          b'@'                          @                   
+65          b'A'                          A                   
+66          b'B'                          B                   
+67          b'C'                          C                   
+68          b'D'                          D                   
+69          b'E'                          E                   
+70          b'F'                          F                   
+71          b'G'                          G                   
+72          b'H'                          H                   
+73          b'I'                          I                   
+74          b'J'                          J                   
+75          b'K'                          K                   
+76          b'L'                          L                   
+77          b'M'                          M                   
+78          b'N'                          N                   
+79          b'O'                          O                   
+80          b'P'                          P                   
+81          b'Q'                          Q                   
+82          b'R'                          R                   
+83          b'S'                          S                   
+84          b'T'                          T                   
+85          b'U'                          U                   
+86          b'V'                          V                   
+87          b'W'                          W                   
+88          b'X'                          X                   
+89          b'Y'                          Y                   
+90          b'Z'                          Z                   
+91          b'['                          [                   
+92          b'\\'                         \                   
+93          b']'                          ]                   
+94          b'^'                          ^                   
+95          b'_'                          _                   
+96          b'`'                          `                   
+97          b'a'                          a                   
+98          b'b'                          b                   
+99          b'c'                          c                   
+100         b'd'                          d                   
+101         b'e'                          e                   
+102         b'f'                          f                   
+103         b'g'                          g                   
+104         b'h'                          h                   
+105         b'i'                          i                   
+106         b'j'                          j                   
+107         b'k'                          k                   
+108         b'l'                          l                   
+109         b'm'                          m                   
+110         b'n'                          n                   
+111         b'o'                          o                   
+112         b'p'                          p                   
+113         b'q'                          q                   
+114         b'r'                          r                   
+115         b's'                          s                   
+116         b't'                          t                   
+117         b'u'                          u                   
+118         b'v'                          v                   
+119         b'w'                          w                   
+120         b'x'                          x                   
+121         b'y'                          y                   
+122         b'z'                          z                   
+123         b'{'                          {                   
+124         b'|'                          |                   
+125         b'}'                          }                   
+126         b'~'                          ~                   
+127         b'\x7f'                                          
+128         b'\x80'                       <bytes>             
+129         b'\x81'                       <bytes>             
+130         b'\x82'                       <bytes>             
+131         b'\x83'                       <bytes>             
+132         b'\x84'                       <bytes>             
+133         b'\x85'                       <bytes>             
+134         b'\x86'                       <bytes>             
+135         b'\x87'                       <bytes>             
+136         b'\x88'                       <bytes>             
+137         b'\x89'                       <bytes>             
+138         b'\x8a'                       <bytes>             
+139         b'\x8b'                       <bytes>             
+140         b'\x8c'                       <bytes>             
+141         b'\x8d'                       <bytes>             
+142         b'\x8e'                       <bytes>             
+143         b'\x8f'                       <bytes>             
+144         b'\x90'                       <bytes>             
+145         b'\x91'                       <bytes>             
+146         b'\x92'                       <bytes>             
+147         b'\x93'                       <bytes>             
+148         b'\x94'                       <bytes>             
+149         b'\x95'                       <bytes>             
+150         b'\x96'                       <bytes>             
+151         b'\x97'                       <bytes>             
+152         b'\x98'                       <bytes>             
+153         b'\x99'                       <bytes>             
+154         b'\x9a'                       <bytes>             
+155         b'\x9b'                       <bytes>             
+156         b'\x9c'                       <bytes>             
+157         b'\x9d'                       <bytes>             
+158         b'\x9e'                       <bytes>             
+159         b'\x9f'                       <bytes>             
+160         b'\xa0'                       <bytes>             
+161         b'\xa1'                       <bytes>             
+162         b'\xa2'                       <bytes>             
+163         b'\xa3'                       <bytes>             
+164         b'\xa4'                       <bytes>             
+165         b'\xa5'                       <bytes>             
+166         b'\xa6'                       <bytes>             
+167         b'\xa7'                       <bytes>             
+168         b'\xa8'                       <bytes>             
+169         b'\xa9'                       <bytes>             
+170         b'\xaa'                       <bytes>             
+171         b'\xab'                       <bytes>             
+172         b'\xac'                       <bytes>             
+173         b'\xad'                       <bytes>             
+174         b'\xae'                       <bytes>             
+175         b'\xaf'                       <bytes>             
+176         b'\xb0'                       <bytes>             
+177         b'\xb1'                       <bytes>             
+178         b'\xb2'                       <bytes>             
+179         b'\xb3'                       <bytes>             
+180         b'\xb4'                       <bytes>             
+181         b'\xb5'                       <bytes>             
+182         b'\xb6'                       <bytes>             
+183         b'\xb7'                       <bytes>             
+184         b'\xb8'                       <bytes>             
+185         b'\xb9'                       <bytes>             
+186         b'\xba'                       <bytes>             
+187         b'\xbb'                       <bytes>             
+188         b'\xbc'                       <bytes>             
+189         b'\xbd'                       <bytes>             
+190         b'\xbe'                       <bytes>             
+191         b'\xbf'                       <bytes>             
+192         b'\xc0'                       <bytes>             
+193         b'\xc1'                       <bytes>             
+194         b'\xc2'                       <bytes>             
+195         b'\xc3'                       <bytes>             
+196         b'\xc4'                       <bytes>             
+197         b'\xc5'                       <bytes>             
+198         b'\xc6'                       <bytes>             
+199         b'\xc7'                       <bytes>             
+200         b'\xc8'                       <bytes>             
+201         b'\xc9'                       <bytes>             
+202         b'\xca'                       <bytes>             
+203         b'\xcb'                       <bytes>             
+204         b'\xcc'                       <bytes>             
+205         b'\xcd'                       <bytes>             
+206         b'\xce'                       <bytes>             
+207         b'\xcf'                       <bytes>             
+208         b'\xd0'                       <bytes>             
+209         b'\xd1'                       <bytes>             
+210         b'\xd2'                       <bytes>             
+211         b'\xd3'                       <bytes>             
+212         b'\xd4'                       <bytes>             
+213         b'\xd5'                       <bytes>             
+214         b'\xd6'                       <bytes>             
+215         b'\xd7'                       <bytes>             
+216         b'\xd8'                       <bytes>             
+217         b'\xd9'                       <bytes>             
+218         b'\xda'                       <bytes>             
+219         b'\xdb'                       <bytes>             
+220         b'\xdc'                       <bytes>             
+221         b'\xdd'                       <bytes>             
+222         b'\xde'                       <bytes>             
+223         b'\xdf'                       <bytes>             
+224         b'\xe0'                       <bytes>             
+225         b'\xe1'                       <bytes>             
+226         b'\xe2'                       <bytes>             
+227         b'\xe3'                       <bytes>             
+228         b'\xe4'                       <bytes>             
+229         b'\xe5'                       <bytes>             
+230         b'\xe6'                       <bytes>             
+231         b'\xe7'                       <bytes>             
+232         b'\xe8'                       <bytes>             
+233         b'\xe9'                       <bytes>             
+234         b'\xea'                       <bytes>             
+235         b'\xeb'                       <bytes>             
+236         b'\xec'                       <bytes>             
+237         b'\xed'                       <bytes>             
+238         b'\xee'                       <bytes>             
+239         b'\xef'                       <bytes>             
+240         b'\xf0'                       <bytes>             
+241         b'\xf1'                       <bytes>             
+242         b'\xf2'                       <bytes>             
+243         b'\xf3'                       <bytes>             
+244         b'\xf4'                       <bytes>             
+245         b'\xf5'                       <bytes>             
+246         b'\xf6'                       <bytes>             
+247         b'\xf7'                       <bytes>             
+248         b'\xf8'                       <bytes>             
+249         b'\xf9'                       <bytes>             
+250         b'\xfa'                       <bytes>             
+251         b'\xfb'                       <bytes>             
+252         b'\xfc'                       <bytes>             
+253         b'\xfd'                       <bytes>             
+254         b'\xfe'                       <bytes>             
+255         b'\xff'                       <bytes>             
+256         b'e '                         e                   
+257         b', '                         ,                   
+258         b'd '                         d                   
+259         b'. '                         .                   
+260         b'r '                         r                   
+261         b'20'                         20                  
+262         b's '                         s                   
+263         b'in'                         in                  
+264         b'on'                         on                  
+265         b'ri'                         ri                  
+266         b't '                         t                   
+267         b'th'                         th                  
+268         b'ed '                        ed                  
+269         b', 20'                       , 20                
+270         b'an'                         an                  
+271         b'ar'                         ar                  
+272         b'er '                        er                  
+273         b'y '                         y                   
+274         b'al'                         al                  
+275         b'the '                       the                 
+276         b'ved '                       ved                 
+277         b'wi'                         wi                  
+278         b'er'                         er                  
+279         b'on '                        on                  
+280         b'wif'                        wif                 
+281         b'Re'                         Re                  
+282         b'Swif'                       Swif                
+283         b'or '                        or                  
+284         b'ch'                         ch                  
+285         b', 201'                      , 201               
+286         b'om'                         om                  
+287         b'ber '                       ber                 
+288         b' the '                       the                
+289         b'ay'                         ay                  
+290         b'en'                         en                  
+291         b'or'                         or                  
+292         b'al '                        al                  
+293         b'em'                         em                  
+294         b'.\n'                        .
+                  
+295         b'rie'                        rie                 
+296         b'ing'                        ing                 
+297         b', 202'                      , 202               
+298         b'ti'                         ti                  
+299         b'ayl'                        ayl                 
+300         b'". '                        ".                  
+301         b'll'                         ll                  
+302         b'Tayl'                       Tayl                
+303         b'trie'                       trie                
+304         b'.\n '                       .
+                  
+305         b'to'                         to                  
+306         b'. Re'                       . Re                
+307         b'. Retrie'                   . Retrie            
+308         b'. Retrieved '               . Retrieved         
+309         b'Taylor '                    Taylor              
+310         b'es'                         es                  
+311         b'Taylor Swif'                Taylor Swif         
+312         b'us'                         us                  
+313         b'rom'                        rom                 
+314         b'ember '                     ember               
+315         b'). '                        ).                  
+316         b'Ar'                         Ar                  
+317         b'from'                       from                
+318         b'). "'                       ). "                
+319         b'and '                       and                 
+320         b're'                         re                  
+321         b'ou'                         ou                  
+322         b'ori'                        ori                 
+323         b'of'                         of                  
+324         b'gin'                        gin                 
+325         b'ing '                       ing                 
+326         b'chi'                        chi                 
+327         b'] '                         ]                   
+328         b'ginal '                     ginal               
+329         b'from the '                  from the            
+330         b'original '                  original            
+331         b'he '                        he                  
+332         b'Archi'                      Archi               
+333         b'Archived '                  Archived            
+334         b'from the original '         from the original   
+335         b'Archived from the original 'Archived from the original 
+336         b'Archived from the original on 'Archived from the original on 
+337         b'. Archived from the original on '. Archived from the original on 
+338         b'a '                         a                   
+339         b'st'                         st                  
+340         b'ic'                         ic                  
+341         b'.['                         .[                  
+342         b'ec'                         ec                  
+343         b'ill'                        ill                 
+344         b"'s "                        's                  
+345         b'Taylor Swift '              Taylor Swift        
+346         b'ov'                         ov                  
+347         b'at'                         at                  
+348         b'as '                        as                  
+349         b'es '                        es                  
+350         b'Ju'                         Ju                  
+351         b'of '                        of                  
+352         b'to '                        to                  
+353         b'um'                         um                  
+354         b'The '                       The                 
+355         b'ard'                        ard                 
+356         b'in '                        in                  
+357         b'an '                        an                  
+358         b'el'                         el                  
+359         b', 2023'                     , 2023              
+360         b'ary '                       ary                 
+361         b'th '                        th                  
+362         b'am'                         am                  
+363         b'ly '                        ly                  
+364         b'op'                         op                  
+365         b'Taylor Swift'               Taylor Swift        
+366         b'tr'                         tr                  
+367         b'is'                         is                  
+368         b'her '                       her                 
+369         b'o '                         o                   
+370         b'uary '                      uary                
+371         b'Nov'                        Nov                 
+372         b'usic'                       usic                
+373         b'November '                  November            
+374         b'ew'                         ew                  
+375         b'at '                        at                  
+376         b'l '                         l                   
+377         b': '                         :                   
+378         b'bo'                         bo                  
+379         b'Swift '                     Swift               
+380         b'Dec'                        Dec                 
+381         b'it'                         it                  
+382         b'ig'                         ig                  
+383         b'Bill'                       Bill                
+384         b'10'                         10                  
+385         b'as'                         as                  
+386         b'ong'                        ong                 
+387         b'Oc'                         Oc                  
+388         b'ati'                        ati                 
+389         b'St'                         St                  
+390         b'Octo'                       Octo                
+391         b'October '                   October             
+392         b'ac'                         ac                  
+393         b'ow'                         ow                  
+394         b'December '                  December            
+395         b'Billbo'                     Billbo              
+396         b'ad'                         ad                  
+397         b'le'                         le                  
+398         b'ur'                         ur                  
+399         b'for '                       for                 
+400         b' ('                          (                  
+401         b', 2022'                     , 2022              
+402         b'ug'                         ug                  
+403         b'ch '                        ch                  
+404         b'st '                        st                  
+405         b'oun'                        oun                 
+406         b'bum'                        bum                 
+407         b'ol'                         ol                  
+408         b'ust '                       ust                 
+409         b'eb'                         eb                  
+410         b'Ma'                         Ma                  
+411         b'July '                      July                
+412         b'). "Taylor Swift '          ). "Taylor Swift    
+413         b'k '                         k                   
+414         b'ers'                        ers                 
+415         b']['                         ][                  
+416         b'Aug'                        Aug                 
+417         b'August '                    August              
+418         b'id'                         id                  
+419         b', 2021'                     , 2021              
+420         b'me'                         me                  
+421         b'ep'                         ep                  
+422         b'201'                        201                 
+423         b'23'                         23                  
+424         b', 2012'                     , 2012              
+425         b'ear'                        ear                 
+426         b', 2020'                     , 2020              
+427         b'In'                         In                  
+428         b'fi'                         fi                  
+429         b'ne '                        ne                  
+430         b'Billboard'                  Billboard           
+431         b'rit'                        rit                 
+432         b'hi'                         hi                  
+433         b'usic '                      usic                
+434         b'.\n "'                      .
+ "                
+435         b'New'                        New                 
+436         b'di'                         di                  
+437         b'Ap'                         Ap                  
+438         b', 2019'                     , 2019              
+439         b'ro'                         ro                  
+440         b"' "                         '                   
+441         b's, '                        s,                  
+442         b'June '                      June                
+443         b'of the '                    of the              
+444         b'cor'                        cor                 
+445         b'21'                         21                  
+446         b'19'                         19                  
+447         b'im'                         im                  
+448         b'en '                        en                  
+449         b'ebr'                        ebr                 
+450         b'ent'                        ent                 
+451         b'oll'                        oll                 
+452         b'Mar'                        Mar                 
+453         b'ric'                        ric                 
+454         b'with '                      with                
+455         b',['                         ,[                  
+456         b'Febr'                       Febr                
+457         b'February '                  February            
+458         b"Taylor Swift's "            Taylor Swift's      
+459         b'". Billboard'               ". Billboard        
+460         b'ea'                         ea                  
+461         b', 2016'                     , 2016              
+462         b'ept'                        ept                 
+463         b'May '                       May                 
+464         b', 2015'                     , 2015              
+465         b'Apri'                       Apri                
+466         b'April '                     April               
+467         b'le '                        le                  
+468         b'Aw'                         Aw                  
+469         b'ation'                      ation               
+470         b'Sept'                       Sept                
+471         b'September '                 September           
+472         b'ra'                         ra                  
+473         b'album'                      album               
+474         b'Ch'                         Ch                  
+475         b've '                        ve                  
+476         b'est '                       est                 
+477         b'Jan'                        Jan                 
+478         b'22'                         22                  
+479         b'January '                   January             
+480         b'ountr'                      ountr               
+481         b'igh'                        igh                 
+482         b'". The '                    ". The              
+483         b', 2023.\n '                 , 2023.
+            
+484         b'13'                         13                  
+485         b'Al'                         Al                  
+486         b'et'                         et                  
+487         b'ess'                        ess                 
+488         b'March '                     March               
+489         b'ut'                         ut                  
+490         b'writ'                       writ                
+491         b'lo'                         lo                  
+492         b'song'                       song                
+493         b'\xe2\x80'                   <bytes>             
+494         b'ard '                       ard                 
+495         b'0 '                         0                   
+496         b'ul'                         ul                  
+497         b'24'                         24                  
+498         b'is '                        is                  
+499         b'tic'                        tic                 
+500         b'ag'                         ag                  
+501         b'" '                         "                   
+502         b'An'                         An                  
+503         b'18'                         18                  
+504         b'for'                        for                 
+505         b'ountry '                    ountry              
+506         b'Ame'                        Ame                 
+507         b'Americ'                     Americ              
+508         b' T'                          T                  
+509         b'sing'                       sing                
+510         b'was '                       was                 
+511         b'12'                         12                  
