@@ -9,6 +9,7 @@ def main():
     print(f'Training BPE tokenizer with vocab size {vocab_size}...')
     tokenizer.train(text, vocab_size, verbose=False)
     print(f'Training complete. Merges learned: {len(tokenizer.merges)}\n')
+    tokenizer.save('results/bpe')
 
     test_sentences = [
         'Taylor Swift is a famous singer-songwriter.',
