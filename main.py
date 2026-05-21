@@ -1,10 +1,10 @@
-from bpe import Tokenizer
+from bpe import BytePairEncoderBasic
 
 def main():
     with open('training_data.txt', 'r', encoding='utf-8') as f:
         text = f.read()
 
-    tokenizer = Tokenizer()
+    tokenizer = BytePairEncoderBasic()
     vocab_size = 512
     print(f'Training BPE tokenizer with vocab size {vocab_size}...')
     tokenizer.train(text, vocab_size, verbose=False)
